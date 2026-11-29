@@ -1,32 +1,43 @@
-# 👋 Hi, I'm Nidhi Singh 
-![](https://komarev.com/ghpvc/?username=Nidhisingh274&color=blueviolet&style=flat-square)
+<div align="center">
 
-I’m an **AI Engineer** specializing in Generative AI, LLMs, and Agentic workflows. With ~2 years of experience bridging **healthcare and research**, I don't just write API calls to LLMs—I build robust, autonomous AI agents and RAG pipelines that solve actual business problems. 
+# Hi, I'm Nidhi Singh 👋
 
-Currently, I'm exploring advanced multi-agent systems and looking for my next big role as an AI Engineer. 
+**AI Engineer • Agentic Workflows • Production RAG • LLMOps & Guardrails**
 
-### 🛠 Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-black?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
+*Building deterministic, evaluated, and cloud-deployed AI systems from first principles.*
 
-### 🧠 What I Do Best
-* **Agentic AI & Complex Workflows:** Designing ReAct-style agents and state machines using **LangGraph** and **LangChain** that can reason, use tools, and execute multi-step tasks.
-* **Retrieval-Augmented Generation (RAG):** Building precise document retrieval systems using **FAISS**, vector embeddings, and custom QA pipelines.
-* **The Full AI Stack:** Taking ideas from research to deployment using **Python, OpenAI, Groq, Ollama, FastAPI, and Streamlit.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nidhisingh9)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nidhisingh27496@gmail.com)
+[![Availability](https://img.shields.io/badge/Status-Immediate_Joiner-00C853?style=for-the-badge)](#)
+![Profile Views](https://komarev.com/ghpvc/?username=Nidhisingh274&color=blueviolet&style=for-the-badge)
 
-### 🚀 Highlighted Projects
-* [**Multi-Tool ReAct Agent**](https://github.com/Nidhisingh274/ReAct--Multi-Tool---Agent): Built an autonomous agentic system using LangGraph and Groq. It dynamically routes queries to custom tools (Arxiv, Wikipedia, Math engines) for real-time problem solving.
-* [**PDF RAG Retrieval System**](https://github.com/Nidhisingh274/RAG-app-using-Faiss-): Developed a localized, privacy-first document QA system using FAISS and local Ollama embeddings to interact with complex documents.
-* [**Minimal LangGraph SuperBot**](https://github.com/Nidhisingh274/SuperBot-LangGraph-Groq-LLM-Minimal-Agent): Engineered a clean, single-node agent flow with message state management and streaming outputs using LLaMA 3.1.
+</div>
 
-### 📫 Let's Connect
-I'm always open to discussing AI architecture, new LLM papers, or exciting job opportunities. 
-* **LinkedIn:** [linkedin.com/in/nidhisingh9](https://www.linkedin.com/in/nidhisingh9)
+---
+
+### ⚡ Engineering Snapshot
+
+| Metric | Production Proof |
+| :--- | :--- |
+| **+18% RAG Faithfulness** | Improved verified **RAGAS faithfulness from `0.61` to `0.72`** by diagnosing and fixing a retrieval pipeline bug |
+| **2 End-to-End AI Systems** | Architected, hardened, and shipped **MedGuide AI** (`v1.0.0`) and an **Enterprise Health-Insurance RAG Assistant** |
+| **75,000+ Records / Month** | Validated high-volume clinical & diagnostic pipelines at **ICMR** (*Corona Warrior* awardee) |
+| **Full LLMOps & Cloud Stack** | Production deployment with **FastAPI, Docker, Kubernetes** (health probes, rolling updates), **Langfuse**, and **Guardrails** |
+
+---
+
+### 🏗️ How I Architect Production AI Systems
+
+Rather than relying on fragile single-prompt wrappers, I design stateful agentic pipelines with strict pre-execution safety checks, hybrid retrieval, and continuous evaluation:
+
+```mermaid
+flowchart LR
+    A[User Query] --> B{Input Guardrails}
+    B -->|Prompt Injection / Unsafe| X[Block & Sanitize]
+    B -->|Verified Safe| C[LangGraph Agent Router]
+    C -->|Structured Queries| D[(SQLite / MySQL)]
+    C -->|Semantic Search| E[(ChromaDB / Pinecone / FAISS)]
+    D & E --> F[Context Reranking & Citation Engine]
+    F --> G[LLM Synthesis: Claude / OpenAI / Groq]
+    G --> H[Cited, Validated Response]
+    G -.-> I[Langfuse Tracing & RAGAS Eval]
