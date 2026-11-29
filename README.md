@@ -2,9 +2,9 @@
 
 # Hi, I'm Nidhi Singh 👋
 
-**AI Engineer • Agentic Systems • Production RAG • LLMOps & Guardrails**
+**AI Engineer | Agentic Workflows | Production RAG | LLMOps and Guardrails**
 
-*I build deterministic, evaluated, and cloud-deployed AI systems—not fragile prompt wrappers.*
+I build end to end AI systems from first principles, combining hybrid retrieval, deterministic guardrails, automated RAGAS evaluation, and Kubernetes deployment.
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nidhisingh9)
 [![Status](https://img.shields.io/badge/Open_to_Work-Immediate_Joiner-00C853?style=for-the-badge)](#)
@@ -14,29 +14,29 @@
 
 ---
 
-### ⚡ Proof of Work & Production Impact
+### Engineering Highlights
 
-| Focus Area | Measurable Outcome |
+| Area | Measurable Impact |
 | :--- | :--- |
-| **RAG Evaluation & Debugging** | Boosted verified **RAGAS faithfulness from `0.61` to `0.72` (+18%)** by diagnosing and fixing a retrieval pipeline bug |
-| **Zero-to-One Shipped Apps** | Architected, hardened, and publicly deployed **MedGuide AI (`v1.0.0`)** after resolving **11 production edge-case issues** |
-| **Cloud & LLMOps Execution** | Deployed containerized FastAPI + LangGraph systems on **Kubernetes** (health probes, rolling updates) with **Langfuse** tracing |
-| **High-Stakes Data Integrity** | Validated **75,000+ clinical & diagnostic records/month** at **ICMR** (*Corona Warrior* awardee) with zero data loss |
+| **RAG Evaluation** | Raised verified RAGAS faithfulness from `0.61` to `0.72` by isolating and fixing a retrieval pipeline bug |
+| **Shipped Systems** | Built and publicly deployed MedGuide AI (`v1.0.0`) after resolving 11 production edge case bugs |
+| **Cloud and LLMOps** | Deployed containerized FastAPI and LangGraph services on Kubernetes with health probes, rolling updates, and Langfuse tracing |
+| **Clinical Data Scale** | Validated over 75,000 diagnostic records per month at ICMR (Corona Warrior awardee) with zero data loss |
 
 ---
 
-### 🏗️ Production AI Architecture I Build
+### Production System Architecture
 
-Every system I ship is designed around **hybrid retrieval**, **pre-execution safety guardrails**, and **automated observability**:
+My RAG and agent pipelines separate input validation, structured SQL querying, semantic vector retrieval, and post generation evaluation:
 
 ```mermaid
 flowchart LR
-    A["User Query"] --> B{"Safety Guardrails"}
-    B -->|"Prompt Injection / Unsafe"| X["Block & Sanitize"]
-    B -->|"Verified Safe"| C["LangGraph Agent Router"]
-    C -->|"Structured Data"| D[("SQLite / MySQL")]
+    A["User Query"] --> B{"Input Guardrails"}
+    B -->|"Prompt Injection"| X["Block Request"]
+    B -->|"Safe Query"| C["LangGraph Agent Router"]
+    C -->|"Structured Tables"| D[("SQLite / MySQL")]
     C -->|"Unstructured Docs"| E[("ChromaDB / Pinecone / FAISS")]
-    D & E --> F["Hybrid Context & Citation Engine"]
+    D & E --> F["Context Reranking and Citations"]
     F --> G["LLM Synthesis (Claude / OpenAI / Groq)"]
-    G --> H["Grounded, Cited Output"]
-    G -.-> I["Langfuse Tracing & RAGAS Eval"]
+    G --> H["Grounded Response"]
+    G -.-> I["Langfuse Tracing and RAGAS Eval"]
