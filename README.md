@@ -2,42 +2,41 @@
 
 # Hi, I'm Nidhi Singh 👋
 
-**AI Engineer • Agentic Workflows • Production RAG • LLMOps & Guardrails**
+**AI Engineer • Agentic Systems • Production RAG • LLMOps & Guardrails**
 
-*Building deterministic, evaluated, and cloud-deployed AI systems from first principles.*
+*I build deterministic, evaluated, and cloud-deployed AI systems—not fragile prompt wrappers.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nidhisingh9)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nidhisingh27496@gmail.com)
-[![Availability](https://img.shields.io/badge/Status-Immediate_Joiner-00C853?style=for-the-badge)](#)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nidhisingh9)
+[![Status](https://img.shields.io/badge/Open_to_Work-Immediate_Joiner-00C853?style=for-the-badge)](#)
 ![Profile Views](https://komarev.com/ghpvc/?username=Nidhisingh274&color=blueviolet&style=for-the-badge)
 
 </div>
 
 ---
 
-### ⚡ Engineering Snapshot
+### ⚡ Proof of Work & Production Impact
 
-| Metric | Production Proof |
+| Focus Area | Measurable Outcome |
 | :--- | :--- |
-| **+18% RAG Faithfulness** | Improved verified **RAGAS faithfulness from `0.61` to `0.72`** by diagnosing and fixing a retrieval pipeline bug |
-| **2 End-to-End AI Systems** | Architected, hardened, and shipped **MedGuide AI** (`v1.0.0`) and an **Enterprise Health-Insurance RAG Assistant** |
-| **75,000+ Records / Month** | Validated high-volume clinical & diagnostic pipelines at **ICMR** (*Corona Warrior* awardee) |
-| **Full LLMOps & Cloud Stack** | Production deployment with **FastAPI, Docker, Kubernetes** (health probes, rolling updates), **Langfuse**, and **Guardrails** |
+| **RAG Evaluation & Debugging** | Boosted verified **RAGAS faithfulness from `0.61` to `0.72` (+18%)** by diagnosing and fixing a retrieval pipeline bug |
+| **Zero-to-One Shipped Apps** | Architected, hardened, and publicly deployed **MedGuide AI (`v1.0.0`)** after resolving **11 production edge-case issues** |
+| **Cloud & LLMOps Execution** | Deployed containerized FastAPI + LangGraph systems on **Kubernetes** (health probes, rolling updates) with **Langfuse** tracing |
+| **High-Stakes Data Integrity** | Validated **75,000+ clinical & diagnostic records/month** at **ICMR** (*Corona Warrior* awardee) with zero data loss |
 
 ---
 
-### 🏗️ How I Architect Production AI Systems
+### 🏗️ Production AI Architecture I Build
 
-Rather than relying on fragile single-prompt wrappers, I design stateful agentic pipelines with strict pre-execution safety checks, hybrid retrieval, and continuous evaluation:
+Every system I ship is designed around **hybrid retrieval**, **pre-execution safety guardrails**, and **automated observability**:
 
 ```mermaid
 flowchart LR
-    A[User Query] --> B{Input Guardrails}
-    B -->|Prompt Injection / Unsafe| X[Block & Sanitize]
-    B -->|Verified Safe| C[LangGraph Agent Router]
-    C -->|Structured Queries| D[(SQLite / MySQL)]
-    C -->|Semantic Search| E[(ChromaDB / Pinecone / FAISS)]
-    D & E --> F[Context Reranking & Citation Engine]
-    F --> G[LLM Synthesis: Claude / OpenAI / Groq]
-    G --> H[Cited, Validated Response]
-    G -.-> I[Langfuse Tracing & RAGAS Eval]
+    A["User Query"] --> B{"Safety Guardrails"}
+    B -->|"Prompt Injection / Unsafe"| X["Block & Sanitize"]
+    B -->|"Verified Safe"| C["LangGraph Agent Router"]
+    C -->|"Structured Data"| D[("SQLite / MySQL")]
+    C -->|"Unstructured Docs"| E[("ChromaDB / Pinecone / FAISS")]
+    D & E --> F["Hybrid Context & Citation Engine"]
+    F --> G["LLM Synthesis (Claude / OpenAI / Groq)"]
+    G --> H["Grounded, Cited Output"]
+    G -.-> I["Langfuse Tracing & RAGAS Eval"]
